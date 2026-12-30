@@ -1,0 +1,50 @@
+{
+ "repo": "87000-cities-towns-apis-for-agents-by-agentpopulation",
+ "title": "Cities and towns API endpoints",
+ "kind": "topic",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 87270,
+ "unique_urls": 87270,
+ "services": 9416,
+ "formats": {
+  "json": 83899,
+  "xml": 1388,
+  "geojson": 957,
+  "csv": 1023,
+  "gtfs": 2,
+  "gbfs": 1
+ },
+ "categories": {
+  "Navigation & Geo/Maps": 41137,
+  "Government & Open Data": 29481,
+  "Transport & Mobility": 5631,
+  "Statistics & Economy": 3078,
+  "Environment": 2694,
+  "Hydrology & Oceans": 2180,
+  "Weather & Climate": 994,
+  "Hazards": 822,
+  "Health": 507,
+  "Energy": 346,
+  "Maritime": 190,
+  "Aviation": 103,
+  "Science": 65,
+  "Finance": 42
+ },
+ "tested_range": {
+  "min": "2026-12-16",
+  "max": "2026-12-26"
+ },
+ "selection_rule": "rows whose title contains one of these words: `city, cities, town, towns, municipal, municipality, municipalities`; rows of organisations tagged `coursework-org` and rows with test, draft or copy titles are left out",
+ "files": [
+  {
+   "name": "data/Cities_and_towns_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 87270
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
